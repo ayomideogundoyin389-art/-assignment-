@@ -1,0 +1,16 @@
+h1 {
+    font-family: Georgia;
+    color: blue;
+    background-color: lightgray;
+    text-align: center;
+    font-weight: bold;
+    font-size: 41px;
+    letter-spacing: 0.4em;
+}
+
+h2 {
+    font-family: Georgia;
+    color: red;
+    size: 18px;
+    letter-spacing: normal;
+}
